@@ -1,0 +1,378 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar {
+  background: #2563eb;
+  padding: 1rem 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+.logo {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+/* ===========================
+   MAIN
+=========================== */
+
+.container {
+  width: min(1100px, 90%);
+  margin: 2rem auto;
+}
+
+/* ===========================
+   SEARCH CARD
+=========================== */
+
+.search-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 18px;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.05);
+
+  margin-bottom: 2rem;
+}
+
+.search-card h1 {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.search-card p {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.search-card input {
+  width: 100%;
+  border: 1px solid #d1d5db;
+
+  border-radius: 12px;
+
+  padding: 0.9rem 1rem;
+
+  transition: 0.2s;
+}
+
+.search-card input:focus {
+  outline: none;
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+/* ===========================
+   ALERT
+=========================== */
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+
+  border: 1px solid #fecaca;
+
+  padding: 1rem;
+  border-radius: 12px;
+
+  margin-bottom: 1rem;
+}
+
+/* ===========================
+   LOADING
+=========================== */
+
+.loading {
+  text-align: center;
+  font-size: 1rem;
+  padding: 2rem;
+  color: #6b7280;
+}
+
+/* ===========================
+   PROFILE
+=========================== */
+
+.profile {
+  background: white;
+
+  border-radius: 18px;
+
+  padding: 2rem;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.05);
+
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 2rem;
+
+  margin-bottom: 2rem;
+}
+
+.profile-image {
+  display: grid;
+
+  text-align: center;
+  width: 100%;
+}
+
+.profile-image img {
+  width: 100%;
+  border-radius: 16px;
+  display: block;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-info h2 {
+  margin-bottom: 0.5rem;
+}
+
+.profile-info p {
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+.profile-button {
+  align-self: flex-start;
+
+  margin-top: 1rem;
+
+  background: #2563eb;
+  color: white;
+
+  padding: 0.75rem 1.25rem;
+
+  border-radius: 10px;
+
+  transition: 0.2s;
+}
+
+.profile-button:hover {
+  background: #1d4ed8;
+}
+
+/* ===========================
+   BADGES
+=========================== */
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+
+  margin: 1.25rem 0;
+}
+
+.badge {
+  padding: 0.5rem 0.85rem;
+
+  border-radius: 999px;
+
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.badge-primary {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.badge-success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.badge-danger {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.badge-dark {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+/* ===========================
+   USER DETAILS
+=========================== */
+
+.user-details {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(200px, 1fr));
+
+  gap: 1rem;
+
+  margin-top: 1.5rem;
+}
+
+.detail-card {
+  background: #f9fafb;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 12px;
+
+  padding: 1rem;
+}
+
+.detail-card span {
+  display: block;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+.detail-card strong {
+  font-size: 1rem;
+}
+
+/* ===========================
+   REPOSITORIES
+=========================== */
+
+.repo-section {
+  background: white;
+
+  border-radius: 18px;
+
+  padding: 2rem;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.repo-section h3 {
+  margin-bottom: 1.25rem;
+}
+
+.repo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.repo {
+  border: 1px solid #e5e7eb;
+
+  border-radius: 12px;
+
+  padding: 1rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: 0.2s;
+}
+
+.repo:hover {
+  background: #f9fafb;
+}
+
+.repo-link {
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.repo-stats {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.repo-stat {
+  font-size: 0.875rem;
+
+  background: #f3f4f6;
+
+  padding: 0.4rem 0.75rem;
+
+  border-radius: 999px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer {
+  margin-top: 3rem;
+
+  text-align: center;
+
+  padding: 2rem;
+
+  color: #6b7280;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 768px) {
+  .profile {
+    grid-template-columns: 1fr;
+  }
+
+  .repo {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .repo-stats {
+    flex-wrap: wrap;
+  }
+
+  .search-card h1 {
+    font-size: 1.5rem;
+  }
+}
